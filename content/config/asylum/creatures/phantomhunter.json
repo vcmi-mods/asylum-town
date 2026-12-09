@@ -1,5 +1,6 @@
 {
 	"phantomhunter" : {
+    "description": "Phantom Hunters have 24 shots and no distance penalty. They ignore morale and mind spells. From experience rank 5 they receive a recurring basic Shield; higher ranks grant additional retaliations.",
 		"name" : {
 			"plural" : "Phantom Hunters",
 			"singular" : "Phantom Hunter"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST3U.def",
 			"map" : "asylum/map/creatures/AVWC182.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS182Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL182Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS182Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL182Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,
@@ -177,8 +178,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.shield"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:shield",
+						"massive" : false
+					}
 				},
 				"values" : [
 					0,

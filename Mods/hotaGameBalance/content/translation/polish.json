@@ -1,0 +1,9 @@
+{
+  "hero.asylum-town.b_pauline.specialty.description": "Zwiększa szybkość łowców cieni i łowców fantomów o 1, a ich bazowy Atak i Obronę o 20% za każdą pełną grupę 3 poziomów bohatera.",
+  "hero.asylum-town.c_harker.specialty.description": "Zwiększa szybkość mrocznych giermków i mrocznych strażników o 1, a ich bazowy Atak i Obronę o 10% za każdą pełną grupę 1 poziomów bohatera.",
+  "hero.asylum-town.d_sisElisa.specialty.description": "Zwiększa szybkość tancerek wiatru i tancerek cienia o 1, a ich bazowy Atak i Obronę o 20% za każdą pełną grupę 2 poziomów bohatera.",
+  "hero.asylum-town.e_renner.specialty.description": "Zwiększa szybkość upiorów i ich ulepszonych wersji o 1, a ich bazowy Atak i Obronę o 20% za każdą pełną grupę 4 poziomów bohatera.",
+  "hero.asylum-town.f_judith.specialty.description": "Zwiększa szybkość duchowych krzyżowców i krzyżowców mroku o 1, a ich bazowy Atak i Obronę o 20% za każdą pełną grupę 5 poziomów bohatera.",
+  "hero.asylum-town.g_stacia.specialty.description": "Zwiększa szybkość koszmarów i klaczy cienia o 1, a ich bazowy Atak i Obronę o 20% za każdą pełną grupę 6 poziomów bohatera.",
+  "hero.asylum-town.k_viola.specialty.description": "Zwiększa limit łącznych punktów życia oddziału podatnego na Hipnozę o 10% za każdą pełną grupę poziomów bohatera równą poziomowi jednostki."
+}

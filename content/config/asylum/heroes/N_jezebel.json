@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/jezebel/UN32T209.bmp",
-			"specialtyLarge" : "asylum/heroes/jezebel/UN44T209.bmp",
-			"large" : "asylum/heroes/jezebel/HPL005MN.bmp",
-			"small" : "asylum/heroes/jezebel/HPS005MN.bmp"
+			"specialtySmall" : "asylum/heroes/jezebel/UN32T209.png",
+			"specialtyLarge" : "asylum/heroes/jezebel/UN44T209.png",
+			"large" : "asylum/heroes/jezebel/HPL005MN.png",
+			"small" : "asylum/heroes/jezebel/HPS005MN.png"
 		},
 
 		"spellbook" : [

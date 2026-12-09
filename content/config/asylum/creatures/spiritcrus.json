@@ -1,5 +1,6 @@
 {
 	"spiritcrus" : {
+    "description": "Spirit Crusaders withstand physical attacks with an innate 30% damage reduction. They are immune to mind spells and unaffected by morale. Experience further improves their combat statistics.",
 		"name" : {
 			"plural" : "Spirit Crusaders",
 			"singular" : "Spirit Crusader"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST5.def",
 			"map" : "asylum/map/creatures/AVWC185.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS185Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL185Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS185Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL185Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,

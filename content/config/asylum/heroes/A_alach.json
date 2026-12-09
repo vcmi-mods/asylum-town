@@ -14,8 +14,8 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/alach/UN32T196.bmp",
-			"specialtyLarge" : "asylum/heroes/alach/UN44T196.bmp",
+			"specialtySmall" : "asylum/heroes/alach/UN32T196.png",
+			"specialtyLarge" : "asylum/heroes/alach/UN44T196.png",
 			"large" : "asylum/heroes/alach/HPL000PF.png",
 			"small" : "asylum/heroes/alach/HPS000PF.png"
 		},

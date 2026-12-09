@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/renner/UN32T200.bmp",
-			"specialtyLarge" : "asylum/heroes/renner/UN44T200.bmp",
-			"large" : "asylum/heroes/renner/HPL004PF.bmp",
-			"small" : "asylum/heroes/renner/HPS004PF.bmp"
+			"specialtySmall" : "asylum/heroes/renner/UN32T200.png",
+			"specialtyLarge" : "asylum/heroes/renner/UN44T200.png",
+			"large" : "asylum/heroes/renner/HPL004PF.png",
+			"small" : "asylum/heroes/renner/HPS004PF.png"
 		},
 
 		"army" : [

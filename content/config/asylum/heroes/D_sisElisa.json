@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/sisElisa/UN32T199.bmp",
-			"specialtyLarge" : "asylum/heroes/sisElisa/UN44T199.bmp",
-			"large" : "asylum/heroes/sisElisa/HPL003PF.bmp",
-			"small" : "asylum/heroes/sisElisa/HPS003PF.bmp"
+			"specialtySmall" : "asylum/heroes/sisElisa/UN32T199.png",
+			"specialtyLarge" : "asylum/heroes/sisElisa/UN44T199.png",
+			"large" : "asylum/heroes/sisElisa/HPL003PF.png",
+			"small" : "asylum/heroes/sisElisa/HPS003PF.png"
 		},
 
 		"army" : [

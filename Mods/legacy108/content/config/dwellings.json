@@ -1,0 +1,149 @@
+{
+  "core:creatureGeneratorCommon": {
+    "types": {
+      "asylumLevel1": {
+        "name": "Mystical Hut",
+        "creatures": [
+          [
+            "asylum-town:darksquire"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG177",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "asylumLevel2": {
+        "name": "Shadow Arena",
+        "creatures": [
+          [
+            "asylum-town:winddancer"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG179",
+            "mask": [
+              "VBB",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "asylumLevel3": {
+        "name": "Psychic Window",
+        "creatures": [
+          [
+            "asylum-town:shadowhunter"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG181",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "asylumLevel4": {
+        "name": "Swampy Pit",
+        "creatures": [
+          [
+            "asylum-town:sadphanton"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG183",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "asylumLevel5": {
+        "name": "Soul Orders",
+        "creatures": [
+          [
+            "asylum-town:spiritcrus"
+          ]
+        ],
+        "guards": [
+          {
+            "amount": 9,
+            "type": "asylum-town:spiritcrus"
+          }
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG185",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "asylumLevel6": {
+        "name": "Black Wood",
+        "creatures": [
+          [
+            "asylum-town:asnightmare"
+          ]
+        ],
+        "guards": [
+          {
+            "amount": 6,
+            "type": "asylum-town:asnightmare"
+          }
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG187",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "asylumLevel7": {
+        "name": "Phantom Zone",
+        "creatures": [
+          [
+            "asylum-town:plwalker"
+          ]
+        ],
+        "guards": [
+          {
+            "amount": 3,
+            "type": "asylum-town:plwalker"
+          }
+        ],
+        "templates": {
+          "default": {
+            "animation": "asylum-legacy108/map/dwellings/AVG189",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VAB"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {
 	"voidwalker" : {
+    "description": "Voidwalkers teleport, prevent retaliation and drain life equal to 50% of eligible damage dealt. They ignore morale and mind spells. Their experience improves attack, defence, damage and health.",
 		"name" : {
 			"plural" : "Voidwalkers",
 			"singular" : "Voidwalker"
@@ -24,8 +25,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST7U.def",
 			"map" : "asylum/map/creatures/AVWC190.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS190Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL190Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS190Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL190Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,
@@ -62,8 +63,9 @@
 				"type" : "BLOCKS_RETALIATION"
 			},
 			"drainsLife" : {
-				"type" : "LIFE_DRAIN",
-				"val" : 50
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 50,
+				"subtype" : "lifeDrain"
 			}
 		},
 		"stackExperience" : [

@@ -1,0 +1,29 @@
+{
+  "name": "Legacy 1.08 – HotA Viola adjustment",
+  "description": "Automatic adjustment of Viola when Legacy 1.08 and HotA Game Balance are both active.",
+  "author": "Asylum Legacies QA",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "depends": [
+    "asylum-town.legacy108",
+    "asylum-town.hotagamebalance"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ],
+    "name": "Legacy 1.08 – balans Violi HotA",
+    "description": "Automatyczna korekta Violi przy jednoczesnym włączeniu Legacy 1.08 i balansu HotA."
+  },
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  }
+}

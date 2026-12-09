@@ -1,5 +1,6 @@
 {
 	"sadphanton" : {
+    "description": "Apparitions are flying undead that can reinforce the army through Rise Apparitions. Experience grants chances to cast Weakness and Misfortune before an attack (each 5–50%) and 6–60% magic resistance.",
 		"name" : {
 			"plural" : "Apparitions",
 			"singular" : "Apparition"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST4.def",
 			"map" : "asylum/map/creatures/AVWC183.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS183Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL183Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS183Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL183Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.5,

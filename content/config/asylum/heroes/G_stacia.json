@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/stacia/UN32T202.bmp",
-			"specialtyLarge" : "asylum/heroes/stacia/UN44T202.bmp",
-			"large" : "asylum/heroes/stacia/HPL006PF.bmp",
-			"small" : "asylum/heroes/stacia/HPS006PF.bmp"
+			"specialtySmall" : "asylum/heroes/stacia/UN32T202.png",
+			"specialtyLarge" : "asylum/heroes/stacia/UN44T202.png",
+			"large" : "asylum/heroes/stacia/HPL006PF.png",
+			"small" : "asylum/heroes/stacia/HPS006PF.png"
 		},
 
 		"army" : [

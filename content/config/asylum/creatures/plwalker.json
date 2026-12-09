@@ -1,5 +1,6 @@
 {
 	"plwalker" : {
+    "description": "Planeswalkers teleport across the battlefield and prevent retaliation. Their attacks benefit from the equivalent of Expert Slayer. They ignore morale and mind spells.",
 		"name" : {
 			"plural" : "Planeswalkers",
 			"singular" : "Planeswalker"
@@ -24,8 +25,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST7.def",
 			"map" : "asylum/map/creatures/AVWC189.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS189Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL189Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS189Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL189Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,

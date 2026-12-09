@@ -1,0 +1,31 @@
+{
+  "name": "HotA Game Balance",
+  "description": "Automatically applies Asylum hero balance when the HotA Heroes balance module is active.",
+  "author": "Asylum Legacies QA",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "depends": [
+    "hota.gamebalance.heroes"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "polish": {
+    "name": "Balans gry HotA",
+    "translations": [
+      "translation/polish.json"
+    ],
+    "description": "Automatycznie dostosowuje balans bohaterów Azylu po aktywacji modułu balansu bohaterów HotA."
+  },
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  },
+  "softDepends": [
+    "asylum-town.legacy108"
+  ]
+}

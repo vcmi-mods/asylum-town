@@ -1,0 +1,897 @@
+{
+  "asylum-town:asylum": {
+    "nativeTerrain": [
+      "core:swamp"
+    ],
+    "preferUndergroundPlacement": false,
+    "creatureBackground": {
+      "120px": "asylum-legacy108/creature-bg-120px.png",
+      "130px": "asylum-legacy108/creature-bg-130px.png"
+    },
+    "puzzleMap": {
+      "prefix": "asylum-legacy108/puzzle-map/ASYPZ",
+      "pieces": [
+        {
+          "x": 6,
+          "y": 7,
+          "index": 36
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 25
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 34
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 23
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 15
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 37
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 38
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 39
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 8
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 47
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 1
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 30
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 41
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 33
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 40
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 11
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 19
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 13
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 24
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 18
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 20
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 46
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 9
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 7
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 48
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 5
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 26
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 22
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 16
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 43
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 10
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 45
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 17
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 21
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 3
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 42
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 14
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 12
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 35
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 29
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 27
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 2
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 32
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 4
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 44
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 31
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 6
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "index": 28
+        }
+      ]
+    },
+    "town": {
+      "townBackground": "asylum-legacy108/town-screen/background.png",
+      "guildWindow": "asylum-legacy108/town-screen/mage-guild.png",
+      "buildingsIcons": "asylum-legacy108/town-hall.def",
+      "structures": {
+        "animatedWater": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSEXT6",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "mageGuild1": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmage",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmage",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmage",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "mageGuild2": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmag2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmag2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmag2",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "mageGuild3": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmag3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmag3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmag3",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "mageGuild4": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmag4",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmag4",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmag4",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "mageGuild5": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmag5",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmag5",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmag5",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "tavern": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSTVRN",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSTVRN",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSTVRN",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dock": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdock",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdock",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdock",
+          "x": 0,
+          "y": 0,
+          "z": 3
+        },
+        "fort": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSCSTL",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSCSTL",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSCSTL",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "citadel": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSCAS2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSCAS2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSCAS2",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "castle": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSCAS3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSCAS3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSCAS3",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "villageHall": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPShall",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPShall",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPShall",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "townHall": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPShal2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPShal2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPShal2",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "cityHall": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPShal3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPShal3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPShal3",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "capitol": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPShal4",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPShal4",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPShal4",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "marketplace": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSmark",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSmark",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSmark",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "resourceSilo": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSsilo",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSsilo",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSsilo",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "blacksmith": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSBLAK",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSBLAK",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSBLAK",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "horde1": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSHRD1",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSHRD1",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSHRD1",
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "hidden": true
+        },
+        "horde1Upgr": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSHRD2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSHRD2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSHRD2",
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "hidden": true
+        },
+        "boat": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSship",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSship",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSship",
+          "x": 0,
+          "y": 0,
+          "z": 4
+        },
+        "special1": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSSPEC",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSSPEC",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSSPEC",
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "special2": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSSpe2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSSpe2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSSpe2",
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "horde2": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSHRD3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSHRD3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSHRD3",
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "hidden": true
+        },
+        "horde2Upgr": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSHRD4",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSHRD4",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSHRD4",
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "hidden": true
+        },
+        "grail": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSHoly",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSHoly",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSHoly",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl1": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_0",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_0",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_0",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl2": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_1",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_1",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_1",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl3": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_2",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl4": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_3",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl5": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_4",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_4",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_4",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingLvl6": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_5",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_5",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_5",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "dwellingLvl7": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSdw_6",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSdw_6",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSdw_6",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl1": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_0",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_0",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_0",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl2": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_1",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_1",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_1",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl3": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_2",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_2",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_2",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl4": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_3",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_3",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_3",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl5": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_4",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_4",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_4",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "dwellingUpLvl6": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_5",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_5",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_5",
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "dwellingUpLvl7": {
+          "animation": "asylum-legacy108/town-screen/buildings/TBPSup_6",
+          "area": "asylum-legacy108/town-screen/buildings-area/TZPSup_6",
+          "border": "asylum-legacy108/town-screen/buildings-border/TOPSup_6",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "icons": {
+        "village": {
+          "normal": {
+            "small": "asylum-legacy108/icons/hall-small.png",
+            "large": "asylum-legacy108/icons/hall-big.png"
+          },
+          "built": {
+            "small": "asylum-legacy108/icons/hall-builded-small.png",
+            "large": "asylum-legacy108/icons/hall-builded-big.png"
+          }
+        },
+        "fort": {
+          "normal": {
+            "small": "asylum-legacy108/icons/fort-small.png",
+            "large": "asylum-legacy108/icons/fort-big.png"
+          },
+          "built": {
+            "small": "asylum-legacy108/icons/fort-builded-small.png",
+            "large": "asylum-legacy108/icons/fort-builded-big.png"
+          }
+        }
+      },
+      "mapObject": {
+        "filters": {
+          "castle": [
+            "allOf",
+            [
+              "castle"
+            ],
+            [
+              "noneOf",
+              [
+                "capitol"
+              ]
+            ]
+          ],
+          "citadel": [
+            "allOf",
+            [
+              "citadel"
+            ],
+            [
+              "noneOf",
+              [
+                "castle"
+              ]
+            ]
+          ],
+          "fort": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "noneOf",
+              [
+                "citadel"
+              ]
+            ]
+          ]
+        },
+        "templates": {
+          "capitol": {
+            "animation": "asylum-legacy108/map/capitol.def"
+          },
+          "castle": {
+            "animation": "asylum-legacy108/map/castle.def"
+          },
+          "citadel": {
+            "animation": "asylum-legacy108/map/citadel.def"
+          },
+          "fort": {
+            "animation": "asylum-legacy108/map/fort.def"
+          },
+          "village": {
+            "animation": "asylum-legacy108/map/village.def"
+          }
+        }
+      },
+      "siege": {
+        "shooter": "asylum-town:shadowhunter",
+        "imagePrefix": "asylum-legacy108/siege/SGPS",
+        "towerIconSmall": "asylum-legacy108/icons/arrowtowerssmall",
+        "towerIconLarge": "asylum-legacy108/icons/arrowtowerslarge",
+        "gate": {
+          "arch": {
+            "x": 486,
+            "y": 232
+          },
+          "gate": {
+            "x": 408,
+            "y": 254
+          }
+        },
+        "moat": {
+          "bank": {
+            "x": 407,
+            "y": 80
+          },
+          "moat": {
+            "x": 407,
+            "y": 80
+          }
+        },
+        "static": {
+          "background": {
+            "x": 600,
+            "y": 50
+          },
+          "bottom": {
+            "x": 509,
+            "y": 346
+          },
+          "top": {
+            "x": 490,
+            "y": 97
+          }
+        },
+        "towers": {
+          "bottom": {
+            "battlement": {
+              "x": 608,
+              "y": 505
+            },
+            "creature": {
+              "x": 382,
+              "y": 308
+            },
+            "tower": {
+              "x": 608,
+              "y": 505
+            }
+          },
+          "keep": {
+            "battlement": {
+              "x": 736,
+              "y": 159
+            },
+            "creature": {
+              "x": 529,
+              "y": -50
+            },
+            "tower": {
+              "x": 736,
+              "y": 159
+            }
+          },
+          "top": {
+            "battlement": {
+              "x": 576,
+              "y": 28
+            },
+            "creature": {
+              "x": 341,
+              "y": -182
+            },
+            "tower": {
+              "x": 576,
+              "y": 28
+            }
+          }
+        },
+        "walls": {
+          "bottom": {
+            "x": 509,
+            "y": 346
+          },
+          "bottomMid": {
+            "x": 468,
+            "y": 299
+          },
+          "upper": {
+            "x": 521,
+            "y": 41
+          },
+          "upperMid": {
+            "x": 471,
+            "y": 147
+          }
+        }
+      },
+      "musicTheme": [
+        "music/factions/AsylumTownLegacy108"
+      ],
+      "buildings": {
+        "townHall": {
+          "requires": [
+            "tavern"
+          ]
+        },
+        "capitol": {
+          "requires": [
+            "castle"
+          ]
+        },
+        "resourceSilo": {
+          "requires": [
+            "marketplace"
+          ]
+        },
+        "horde1": {
+          "name": "Dark Crystal",
+          "description": "The Dark Crystal will increase Dark Squire production by 6 per week."
+        },
+        "horde1Upgr": {
+          "name": "Dark Crystal",
+          "description": "The Dark Crystal will increase Dark Guard production by 6 per week."
+        },
+        "special1": {
+          "name": "Arcane Vine",
+          "description": "The Arcane Vine increases the Spellpower by +3 for heroes in a siege war.",
+          "cost#override": {
+            "crystal": 2,
+            "gems": 2,
+            "gold": 1000
+          },
+          "bonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "spellpower",
+              "val": 3
+            }
+          ]
+        },
+        "special2": {
+          "name": "Misfortune Pool",
+          "description": "The Misfortune Pool decreases the Luck of attacking troops by 2 when defending this town.",
+          "cost#override": {
+            "gold": 1000
+          },
+          "bonuses": [
+            {
+              "type": "BATTLE_EVENT_TRIGGER",
+              "subtype": "asylum-town:misfortunePoolBootstrap",
+              "val": -2,
+              "hidden": true
+            }
+          ]
+        },
+        "horde2": {
+          "cost#override": {
+            "gold": 1000,
+            "gems": 3,
+            "sulfur": 3
+          }
+        },
+        "horde2Upgr": {
+          "name": "Spectre Wetland",
+          "description": "The Spectre Wetland will increase Sorrow Apparitions production by 2 per week.",
+          "cost#override": {
+            "gold": 1000,
+            "gems": 3,
+            "sulfur": 3
+          }
+        },
+        "grail": {
+          "description": "The presence of the Starlight Mirage increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day, and increases the Power and Knowledge of a garrison hero by +5 when defending against a siege.",
+          "bonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "spellpower",
+              "val": 5
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "knowledge",
+              "val": 5
+            }
+          ]
+        },
+        "dwellingLvl5": {
+          "name": "Soul Order",
+          "description": "The Soul Order allows you to recruit Spirit Crusaders."
+        },
+        "dwellingLvl6": {
+          "name": "Black Wood",
+          "description": "The Black Wood allows you to recruit Nightmares."
+        },
+        "dwellingUpLvl4": {
+          "description": "The Upg. Swampy Pit allows you to recruit Sorrow Apparitions."
+        },
+        "dwellingUpLvl5": {
+          "name": "Upg. Soul Order",
+          "description": "The Upg. Soul Order allows you to recruit Soul Crusaders.",
+          "requires": [
+            "dwellingUpLvl4"
+          ]
+        },
+        "dwellingUpLvl6": {
+          "name": "Upg. Black Wood",
+          "description": "The Upg. Black Wood allows you to recruit Shadowmares."
+        }
+      },
+      "names#override": [
+        "Engardine",
+        "Goulsdale",
+        "Garrawa",
+        "Bathburn",
+        "Padston",
+        "Hurstarra",
+        "Wiggs Cliff",
+        "Heart Springs",
+        "Dreamforest",
+        "Latte Creek",
+        "Gabriels",
+        "Dream Junction",
+        "Cabarita",
+        "Pattney",
+        "Galliwood",
+        "Gilamine"
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {
 	"sorrowphanton" : {
+    "description": "Will-o'-the-Wisps are upgraded flying undead. Their attacks inflict Sorrow on susceptible targets. Veterans gain the same pre-attack Weakness and Misfortune effects as Apparitions and up to 60% magic resistance.",
 		"name" : {
 			"plural" : "Will-o'-the-Wisps",
 			"singular" : "Will-o'-the-Wisp"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST4U.def",
 			"map" : "asylum/map/creatures/AVWC184.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS184Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL184Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS184Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL184Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.5,

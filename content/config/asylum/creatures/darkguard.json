@@ -1,5 +1,6 @@
 {
 	"darkguard" : {
+    "description": "The Dark Guard is the upgraded front-line infantry of Asylum. Mind magic and morale do not affect it. Veteran guards gain up to 20% physical damage reduction.",
 		"name" : {
 			"plural" : "Dark Guards",
 			"singular" : "Dark Guard"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST1U.def",
 			"map" : "asylum/map/creatures/AVWC178.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS178Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL178Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS178Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL178Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,

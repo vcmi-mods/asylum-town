@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/mog/UN32T205.bmp",
-			"specialtyLarge" : "asylum/heroes/mog/UN44T205.bmp",
-			"large" : "asylum/heroes/mog/HPL001MN.bmp",
-			"small" : "asylum/heroes/mog/HPS001MN.bmp"
+			"specialtySmall" : "asylum/heroes/mog/UN32T205.png",
+			"specialtyLarge" : "asylum/heroes/mog/UN44T205.png",
+			"large" : "asylum/heroes/mog/HPL001MN.png",
+			"small" : "asylum/heroes/mog/HPS001MN.png"
 		},
 
 		"spellbook" : [

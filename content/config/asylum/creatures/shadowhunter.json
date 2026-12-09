@@ -1,5 +1,6 @@
 {
 	"shadowhunter" : {
+    "description": "Shadow Hunters provide ranged support with 12 shots. They ignore morale and mind spells. At experience rank 5 they lose the distance penalty; at rank 10 they also ignore the wall penalty.",
 		"name" : {
 			"plural" : "Shadow Hunters",
 			"singular" : "Shadow Hunter"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST3.def",
 			"map" : "asylum/map/creatures/AVWC181.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS181Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL181Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS181Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL181Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,

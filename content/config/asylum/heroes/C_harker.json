@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/harker/UN32T198.bmp",
-			"specialtyLarge" : "asylum/heroes/harker/UN44T198.bmp",
-			"large" : "asylum/heroes/harker/HPL002PF.bmp",
-			"small" : "asylum/heroes/harker/HPS002PF.bmp"
+			"specialtySmall" : "asylum/heroes/harker/UN32T198.png",
+			"specialtyLarge" : "asylum/heroes/harker/UN44T198.png",
+			"large" : "asylum/heroes/harker/HPL002PF.png",
+			"small" : "asylum/heroes/harker/HPS002PF.png"
 		},
 
 		"army" : [

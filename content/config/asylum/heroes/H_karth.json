@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/karth/UN32T203.bmp",
-			"specialtyLarge" : "asylum/heroes/karth/UN44T203.bmp",
-			"large" : "asylum/heroes/karth/HPL007PF.bmp",
-			"small" : "asylum/heroes/karth/HPS007PF.bmp"
+			"specialtySmall" : "asylum/heroes/karth/UN32T203.png",
+			"specialtyLarge" : "asylum/heroes/karth/UN44T203.png",
+			"large" : "asylum/heroes/karth/HPL007PF.png",
+			"small" : "asylum/heroes/karth/HPS007PF.png"
 		},
 
 		"army" : [

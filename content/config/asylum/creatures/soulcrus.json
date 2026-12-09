@@ -1,5 +1,6 @@
 {
 	"soulcrus" : {
+    "description": "Soul Crusaders trade some protection for greater offensive power. They reduce physical damage taken by 25% and have a 50% chance to deal double damage. They ignore morale and mind spells.",
 		"name" : {
 			"plural" : "Soul Crusaders",
 			"singular" : "Soul Crusader"
@@ -23,8 +24,8 @@
 		"graphics" : {
 			"animation" : "asylum/battle/creatures/CPST5U.def",
 			"map" : "asylum/map/creatures/AVWC186.def",
-			"iconSmall" : "asylum/iconsSmall/creatures/CPRS186Y.bmp",
-			"iconLarge" : "asylum/iconsBig/creatures/CPRL186Y.bmp",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS186Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL186Y.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.25,
@@ -52,7 +53,7 @@
 			},
 			"Spirit" : {
 				"type" : "GENERAL_DAMAGE_REDUCTION",
-				"val" : 30,
+				"val" : 25,
 				"subtype" : "damageTypeAll"
 			},
 			"deathStrike" : {

@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/mona/UN32T208.bmp",
-			"specialtyLarge" : "asylum/heroes/mona/UN44T208.bmp",
-			"large" : "asylum/heroes/mona/HPL004MN.bmp",
-			"small" : "asylum/heroes/mona/HPS004MN.bmp"
+			"specialtySmall" : "asylum/heroes/mona/UN32T208.png",
+			"specialtyLarge" : "asylum/heroes/mona/UN44T208.png",
+			"large" : "asylum/heroes/mona/HPL004MN.png",
+			"small" : "asylum/heroes/mona/HPS004MN.png"
 		},
 
 		"spellbook" : [

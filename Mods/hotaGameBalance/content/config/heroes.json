@@ -1,0 +1,72 @@
+{
+  "asylum-town:b_pauline": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases Speed of any Shadow Hunters or Phantom Hunters by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+      }
+    }
+  },
+  "asylum-town:c_harker": {
+    "specialty": {
+      "stepSize": 10
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases Speed of any Dark Squires or Dark Guards by 1 and their Attack and Defense skills by 10% for every level (rounded up)."
+      }
+    }
+  },
+  "asylum-town:d_sisElisa": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases Speed of any Wind Dancers or Shadow Dancers by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+      }
+    }
+  },
+  "asylum-town:e_renner": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases the Speed of Apparitions and their upgrades by 1 and their Attack and Defense skills by 20% for every 4 hero levels (rounded up)."
+      }
+    }
+  },
+  "asylum-town:f_judith": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases Speed of any Spirit Crusaders or Soul Crusaders by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+      }
+    }
+  },
+  "asylum-town:g_stacia": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases Speed of any Nightmares or Shadowmares by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+      }
+    }
+  },
+  "asylum-town:k_viola": {
+    "specialty": {
+      "spellScalingVal": 10
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases the maximum total health affected by Hypnotize by 10% for every full group of hero levels equal to the target creature tier."
+      }
+    }
+  }
+}

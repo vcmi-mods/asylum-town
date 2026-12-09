@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "asylum/heroes/pauline/UN32T197.bmp",
-			"specialtyLarge" : "asylum/heroes/pauline/UN44T197.bmp",
-			"large" : "asylum/heroes/pauline/HPL001PF.bmp",
-			"small" : "asylum/heroes/pauline/HPS001PF.bmp"
+			"specialtySmall" : "asylum/heroes/pauline/UN32T197.png",
+			"specialtyLarge" : "asylum/heroes/pauline/UN44T197.png",
+			"large" : "asylum/heroes/pauline/HPL001PF.png",
+			"small" : "asylum/heroes/pauline/HPS001PF.png"
 		},
 
 		"army" : [
