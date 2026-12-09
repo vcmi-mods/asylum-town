@@ -1,6 +1,6 @@
 {
 	"voidwalker" : {
-    "description": "Voidwalkers teleport, prevent retaliation and drain life equal to 50% of eligible damage dealt. They ignore morale and mind spells. Their experience improves attack, defence, damage and health.",
+		"description" : "Voidwalkers teleport, prevent retaliation and drain life equal to 50% of eligible damage dealt. They ignore morale and mind spells. Their experience improves attack, defence, damage and health.",
 		"name" : {
 			"plural" : "Voidwalkers",
 			"singular" : "Voidwalker"

@@ -1,269 +1,269 @@
 {
-  "asylum-town:asylumMoat": {
-    "levels": {
-      "base": {
-        "battleEffects": {
-          "moat": {
-            "moatDamage": 90
-          }
-        }
-      }
-    }
-  },
-  "asylum-town:seduce": {
-    "name": "Mental Shackles",
-    "targetType": "CREATURE",
-    "levels#override": {
-      "base": {
-        "power": 10,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "cost": 30,
-        "description": "{Mental Shackles}\r\n\r\nMake one troop of enemies be controlled after attacked or being attacked."
-      },
-      "none": {
-        "description": "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 50%.",
-        "cost": 30,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "HYPNOTIZED",
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              },
-              "speed": {
-                "type": "STACKS_SPEED",
-                "valueType": "PERCENT_TO_ALL",
-                "val": -50,
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "basic": {
-        "description": "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 50%.",
-        "cost": 25,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "HYPNOTIZED",
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              },
-              "speed": {
-                "type": "STACKS_SPEED",
-                "valueType": "PERCENT_TO_ALL",
-                "val": -50,
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "advanced": {
-        "description": "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 30%.",
-        "cost": 22,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "HYPNOTIZED",
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              },
-              "speed": {
-                "type": "STACKS_SPEED",
-                "valueType": "PERCENT_TO_ALL",
-                "val": -30,
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "expert": {
-        "description": "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 20%.",
-        "cost": 20,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "HYPNOTIZED",
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              },
-              "speed": {
-                "type": "STACKS_SPEED",
-                "valueType": "PERCENT_TO_ALL",
-                "val": -20,
-                "duration": [
-                  "UNTIL_ATTACK",
-                  "UNTIL_BEING_ATTACKED"
-                ]
-              }
-            }
-          }
-        }
-      }
-    },
-    "graphics": {
-      "iconBook": "NewOldSpellsLegacy108/Seduced.png",
-      "iconScroll": "NewOldSpellsLegacy108/Seduced1.png",
-      "iconScenarioBonus": "NewOldSpellsLegacy108/Seduced2.png",
-      "iconEffect": "NewOldSpellsLegacy108/Seduced3.png"
-    },
-    "animation": {
-      "affect": [
-        {
-          "defName": "NewOldSpellsLegacy108/DreadEye.DEF",
-          "verticalPosition": "bottom"
-        }
-      ]
-    },
-    "sounds": {
-      "cast": "HYPNOTIZ"
-    }
-  },
-  "asylum-town:terrorEye": {
-    "name": "Demonic Eyes",
-    "targetType": "CREATURE",
-    "levels#override": {
-      "base": {
-        "power": 10,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "cost": 0,
-        "description": "{Dread Eyes}"
-      },
-      "none": {
-        "description": "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
-        "cost": 0,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "NO_RETALIATION",
-                "duration": "N_TURNS"
-              }
-            }
-          }
-        }
-      },
-      "basic": {
-        "description": "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
-        "cost": 0,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "NO_RETALIATION",
-                "duration": "N_TURNS"
-              }
-            }
-          }
-        }
-      },
-      "advanced": {
-        "description": "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
-        "cost": 0,
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "NO_RETALIATION",
-                "duration": "N_TURNS"
-              }
-            }
-          }
-        }
-      },
-      "expert": {
-        "description": "{Demonic Eyes}\n\nPrevents all susceptible enemy stacks from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
-        "cost": 0,
-        "range": "X",
-        "battleEffects": {
-          "legacyTimed": {
-            "type": "core:timed",
-            "bonus": {
-              "undead": {
-                "type": "NO_RETALIATION",
-                "duration": "N_TURNS"
-              }
-            }
-          }
-        }
-      }
-    },
-    "graphics": {
-      "iconBook": "NewOldSpellsLegacy108/Forgetfulness0.png",
-      "iconScroll": "NewOldSpellsLegacy108/Forgetfulness1.png",
-      "iconScenarioBonus": "NewOldSpellsLegacy108/Forgetfulness2.png",
-      "iconEffect": "NewOldSpellsLegacy108/Forgetfulness3.png"
-    },
-    "animation": {
-      "affect": [
-        {
-          "defName": "NewOldSpellsLegacy108/DreadEye.DEF",
-          "verticalPosition": "bottom"
-        }
-      ]
-    },
-    "sounds": {
-      "cast": "NewOldSpells/sound.spell.disintegrate.wav"
-    }
-  },
-  "asylum-town:summonJester": {
-    "defaultGainChance": 0,
-    "gainChance#override": {},
-    "flags": {
-      "special": true
-    }
-  },
-  "asylum-town:summonApps": {
-    "levels": {
-      "none": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
-      },
-      "basic": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
-      },
-      "advanced": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
-      },
-      "expert": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
-      }
-    }
-  }
+	"asylum-town:asylumMoat" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"moat" : {
+						"moatDamage" : 90
+					}
+				}
+			}
+		}
+	},
+	"asylum-town:seduce" : {
+		"name" : "Mental Shackles",
+		"targetType" : "CREATURE",
+		"levels#override" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"cost" : 30,
+				"description" : "{Mental Shackles}\r\n\r\nMake one troop of enemies be controlled after attacked or being attacked."
+			},
+			"none" : {
+				"description" : "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 50%.",
+				"cost" : 30,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_ALL",
+								"val" : -50,
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							}
+						}
+					}
+				}
+			},
+			"basic" : {
+				"description" : "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 50%.",
+				"cost" : 25,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_ALL",
+								"val" : -50,
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							}
+						}
+					}
+				}
+			},
+			"advanced" : {
+				"description" : "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 30%.",
+				"cost" : 22,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_ALL",
+								"val" : -30,
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"description" : "{Mental Shackles}\n\nControls one enemy stack until it attacks or is attacked. Speed is reduced by 20%.",
+				"cost" : 20,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_ALL",
+								"val" : -20,
+								"duration" : [
+									"UNTIL_ATTACK",
+									"UNTIL_BEING_ATTACKED"
+								]
+							}
+						}
+					}
+				}
+			}
+		},
+		"graphics" : {
+			"iconBook" : "NewOldSpellsLegacy108/Seduced.png",
+			"iconScroll" : "NewOldSpellsLegacy108/Seduced1.png",
+			"iconScenarioBonus" : "NewOldSpellsLegacy108/Seduced2.png",
+			"iconEffect" : "NewOldSpellsLegacy108/Seduced3.png"
+		},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "NewOldSpellsLegacy108/DreadEye.DEF",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "HYPNOTIZ"
+		}
+	},
+	"asylum-town:terrorEye" : {
+		"name" : "Demonic Eyes",
+		"targetType" : "CREATURE",
+		"levels#override" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"cost" : 0,
+				"description" : "{Dread Eyes}"
+			},
+			"none" : {
+				"description" : "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "NO_RETALIATION",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"basic" : {
+				"description" : "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "NO_RETALIATION",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"advanced" : {
+				"description" : "{Demonic Eyes}\n\nPrevents one susceptible enemy stack from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "NO_RETALIATION",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"description" : "{Demonic Eyes}\n\nPrevents all susceptible enemy stacks from retaliating for the duration of the effect. Immunity to fear alone does not grant immunity to this ability.",
+				"cost" : 0,
+				"range" : "X",
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"undead" : {
+								"type" : "NO_RETALIATION",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			}
+		},
+		"graphics" : {
+			"iconBook" : "NewOldSpellsLegacy108/Forgetfulness0.png",
+			"iconScroll" : "NewOldSpellsLegacy108/Forgetfulness1.png",
+			"iconScenarioBonus" : "NewOldSpellsLegacy108/Forgetfulness2.png",
+			"iconEffect" : "NewOldSpellsLegacy108/Forgetfulness3.png"
+		},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "NewOldSpellsLegacy108/DreadEye.DEF",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "NewOldSpells/sound.spell.disintegrate.wav"
+		}
+	},
+	"asylum-town:summonJester" : {
+		"defaultGainChance" : 0,
+		"gainChance#override" : {},
+		"flags" : {
+			"special" : true
+		}
+	},
+	"asylum-town:summonApps" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
+			},
+			"basic" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
+			},
+			"advanced" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
+			},
+			"expert" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 50 health; the original stack size and total health also limit the result."
+			}
+		}
+	}
 }

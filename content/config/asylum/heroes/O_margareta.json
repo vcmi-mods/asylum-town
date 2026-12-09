@@ -1,60 +1,60 @@
 {
-  "o_margareta": {
-    "class": "mentalist",
-    "female": true,
-    "texts": {
-      "name": "Margareta",
-      "biography": "Margareta is a famous sorceress, but less people know her background. Many individuals like talking with her. However, they never remember what they talk with Margareta, because all of their memories in this moment were deleted by the powerful sorceress. ",
-      "specialty": {
-        "description": "Casts Forgetfulness at no less than Advanced mastery, fully preventing ranged attacks. Expert Water Magic enables mass casting.",
-        "tooltip": "Spell bonus: Forgetfulness",
-        "name": "Forgetfulness"
-      }
-    },
-    "images": {
-      "specialtySmall": "asylum/heroes/margareta/UN32T210.png",
-      "specialtyLarge": "asylum/heroes/margareta/UN44T210.png",
-      "large": "asylum/heroes/margareta/HPL006MN.png",
-      "small": "asylum/heroes/margareta/HPS006MN.png"
-    },
-    "spellbook": [
-      "forgetfulness"
-    ],
-    "army": [
-      {
-        "creature": "darksquire",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "winddancer",
-        "max": 8,
-        "min": 5
-      },
-      {
-        "creature": "shadowhunter",
-        "max": 5,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "fireMagic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "forgetfulness": {
-          "type": "SPELL",
-          "subtype": "forgetfulness",
-          "val": 2
-        }
-      }
-    }
-  }
+	"o_margareta" : {
+		"class" : "mentalist",
+		"female" : true,
+		"texts" : {
+			"name" : "Margareta",
+			"biography" : "Margareta is a famous sorceress, but less people know her background. Many individuals like talking with her. However, they never remember what they talk with Margareta, because all of their memories in this moment were deleted by the powerful sorceress. ",
+			"specialty" : {
+				"description" : "Casts Forgetfulness at no less than Advanced mastery, fully preventing ranged attacks. Expert Water Magic enables mass casting.",
+				"tooltip" : "Spell bonus: Forgetfulness",
+				"name" : "Forgetfulness"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "asylum/heroes/margareta/UN32T210.png",
+			"specialtyLarge" : "asylum/heroes/margareta/UN44T210.png",
+			"large" : "asylum/heroes/margareta/HPL006MN.png",
+			"small" : "asylum/heroes/margareta/HPS006MN.png"
+		},
+		"spellbook" : [
+			"forgetfulness"
+		],
+		"army" : [
+			{
+				"creature" : "darksquire",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "winddancer",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "shadowhunter",
+				"max" : 5,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"forgetfulness" : {
+					"type" : "SPELL",
+					"subtype" : "forgetfulness",
+					"val" : 2
+				}
+			}
+		}
+	}
 }

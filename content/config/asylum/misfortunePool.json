@@ -1,24 +1,24 @@
 {
-  "misfortunePoolBootstrap": {
-    "implements": "battleEvent",
-    "script": "battleEvent/misfortunePoolBootstrap",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": ""
-  },
-  "misfortunePoolPenalty": {
-    "implements": "battleEvent",
-    "script": "battleEvent/misfortunePoolPenalty",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": ""
-  }
+	"misfortunePoolBootstrap" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/misfortunePoolBootstrap",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	},
+	"misfortunePoolPenalty" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/misfortunePoolPenalty",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

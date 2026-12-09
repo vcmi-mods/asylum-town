@@ -1,6 +1,6 @@
 {
 	"acommander" : {
-    "description": "The Demon of Dream is the Modern commander of Asylum. It fights in melee, has 5% innate magic resistance and casts Expert Bloodlust. Commander spell skills improve casting capacity and enchantment duration.",
+		"description" : "The Demon of Dream is the Modern commander of Asylum. It fights in melee, has 5% innate magic resistance and casts Expert Bloodlust. Commander spell skills improve casting capacity and enchantment duration.",
 		"name" : {
 			"plural" : "Demons of Dream",
 			"singular" : "Demon of Dream"

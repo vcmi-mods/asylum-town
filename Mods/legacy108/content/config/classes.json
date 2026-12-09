@@ -1,32 +1,32 @@
 {
-  "asylum-town:pathfinder": {
-    "animation": {
-      "battle": {
-        "female": "asylum-legacy108/battle/heroes/MightFem",
-        "male": "asylum-legacy108/battle/heroes/CH22"
-      }
-    },
-    "mapObject": {
-      "templates": {
-        "default": {
-          "animation": "asylum-legacy108/map/heroes/AH22_"
-        }
-      }
-    }
-  },
-  "asylum-town:mentalist": {
-    "animation": {
-      "battle": {
-        "female": "asylum-legacy108/battle/heroes/CH23",
-        "male": "asylum-legacy108/battle/heroes/MageMA"
-      }
-    },
-    "mapObject": {
-      "templates": {
-        "default": {
-          "animation": "asylum-legacy108/map/heroes/AH23_"
-        }
-      }
-    }
-  }
+	"asylum-town:pathfinder" : {
+		"animation" : {
+			"battle" : {
+				"female" : "asylum-legacy108/battle/heroes/MightFem",
+				"male" : "asylum-legacy108/battle/heroes/CH22"
+			}
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "asylum-legacy108/map/heroes/AH22_"
+				}
+			}
+		}
+	},
+	"asylum-town:mentalist" : {
+		"animation" : {
+			"battle" : {
+				"female" : "asylum-legacy108/battle/heroes/CH23",
+				"male" : "asylum-legacy108/battle/heroes/MageMA"
+			}
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "asylum-legacy108/map/heroes/AH23_"
+				}
+			}
+		}
+	}
 }

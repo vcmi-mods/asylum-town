@@ -1,454 +1,454 @@
 {
-  "asylum-town:acommander": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/acommander.def",
-      "map": "asylum-legacy108/map/creatures/mapacommander.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/acommander.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/acommander.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      },
-      "missile": {
-        "projectile": "asylum-legacy108/battle/creatures/projectile/shot247.def",
-        "attackClimaxFrame": 6,
-        "offset": {
-          "lowerX": 42,
-          "lowerY": -83,
-          "middleX": 42,
-          "middleY": -83,
-          "upperX": 42,
-          "upperY": -83
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "sound#override": {
-      "attack": "MGELATTK.wav",
-      "defend": "MGELDFND.wav",
-      "killed": "MGELKILL.wav",
-      "move": "MGELMOVE.wav",
-      "shoot": "STORSHOT.wav",
-      "wince": "MGELWNCE.wav"
-    },
-    "name": {
-      "plural": "Phantom Creators",
-      "singular": "Phantom Creator"
-    },
-    "aiValue": 1021,
-    "fightValue": 916,
-    "hitPoints": 60,
-    "speed": 5,
-    "damage": {
-      "max": 15,
-      "min": 5
-    },
-    "growth": 1,
-    "abilities": {
-      "canShoot": {
-        "type": "SHOOTER"
-      }
-    },
-    "description": "The Phantom Creator is the historical commander of Asylum. It begins with 60 HP and can shoot 24 times. It retains 5% innate magic resistance and casts Expert Bloodlust."
-  },
-  "asylum-town:asnightmare": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST6.def",
-      "map": "asylum-legacy108/map/creatures/AVWC187.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS187Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL187Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS6ATTK.wav",
-      "defend": "asylum-legacy108/CPS6DFND.wav",
-      "killed": "asylum-legacy108/CPS6KILL.wav",
-      "move": "asylum-legacy108/CPS6MOVE.wav",
-      "wince": "asylum-legacy108/CPS6WNCE.wav"
-    }
-  },
-  "asylum-town:darkguard": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST1U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC178.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS178Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPRL178Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU1ATTK.wav",
-      "defend": "asylum-legacy108/CPU1DFND.wav",
-      "killed": "asylum-legacy108/CPU1KILL.wav",
-      "move": "asylum-legacy108/CPU1Move.wav",
-      "wince": "asylum-legacy108/CPU1WNCE.wav"
-    }
-  },
-  "asylum-town:darksquire": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST1.def",
-      "map": "asylum-legacy108/map/creatures/AVWC177.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS177Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPRL177Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS1Attk.wav",
-      "defend": "asylum-legacy108/CPS1Dfnd.wav",
-      "killed": "asylum-legacy108/CPS1Kill.wav",
-      "move": "asylum-legacy108/CPS1Move.wav",
-      "wince": "asylum-legacy108/CPS1Wnce.wav"
-    }
-  },
-  "asylum-town:phantomhunter": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST3U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC182.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS182Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPRL182Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      },
-      "missile": {
-        "projectile": "PELFX.DEF",
-        "attackClimaxFrame": 7,
-        "offset": {
-          "upperX": 38,
-          "upperY": -65,
-          "middleX": 36,
-          "middleY": -59,
-          "lowerX": 21,
-          "lowerY": -50
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU3ATTK.wav",
-      "defend": "asylum-legacy108/CPU3DFND.wav",
-      "killed": "asylum-legacy108/CPU3KILL.wav",
-      "move": "asylum-legacy108/CPU3MOVE.wav",
-      "shoot": "asylum-legacy108/CPU3SHOT.wav",
-      "wince": "asylum-legacy108/CPU3WNCE.wav"
-    }
-  },
-  "asylum-town:plwalker": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST7.def",
-      "map": "asylum-legacy108/map/creatures/AVWC189.DEF",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CprS189Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL189Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS7ATTK.wav",
-      "defend": "asylum-legacy108/CPS7DFND.wav",
-      "killed": "asylum-legacy108/CPS7KILL.wav",
-      "move": "asylum-legacy108/CPS7MOVE.wav",
-      "wince": "asylum-legacy108/CPS7WNCE.wav",
-      "startMoving": "asylum-legacy108/CPS7EXT1.wav",
-      "endMoving": "asylum-legacy108/CPS7EXT2.wav"
-    }
-  },
-  "asylum-town:sadphanton": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST4.def",
-      "map": "asylum-legacy108/map/creatures/AVWC183.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS183Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL183Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.5,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS4ATTK.wav",
-      "defend": "asylum-legacy108/CPS4DFND.wav",
-      "killed": "asylum-legacy108/CPS4KILL.wav",
-      "move": "asylum-legacy108/CPS4MOVE.wav",
-      "wince": "asylum-legacy108/CPS4WNCE.wav"
-    }
-  },
-  "asylum-town:shadowdancer": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST2U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC180.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS180Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL180Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU2ATTK.wav",
-      "defend": "asylum-legacy108/CPU2DFND.wav",
-      "killed": "asylum-legacy108/CPU2KILL.wav",
-      "move": "asylum-legacy108/CPU2MOVE.wav",
-      "wince": "asylum-legacy108/CPU2WNCE.wav"
-    }
-  },
-  "asylum-town:shadowhunter": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST3.def",
-      "map": "asylum-legacy108/map/creatures/AVWC181.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS181Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPRL181Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      },
-      "missile": {
-        "projectile": "PELFX.DEF",
-        "attackClimaxFrame": 7,
-        "offset": {
-          "upperX": 38,
-          "upperY": -65,
-          "middleX": 36,
-          "middleY": -59,
-          "lowerX": 21,
-          "lowerY": -50
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS3ATTK.wav",
-      "defend": "asylum-legacy108/CPS3DFND.wav",
-      "killed": "asylum-legacy108/CPS3KILL.wav",
-      "move": "asylum-legacy108/CPS3MOVE.wav",
-      "shoot": "asylum-legacy108/CPS3SHOT.wav",
-      "wince": "asylum-legacy108/CPS3WNCE.wav"
-    }
-  },
-  "asylum-town:shadowmare": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST6U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC188.DEF",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS188Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL188Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU6ATTK.wav",
-      "defend": "asylum-legacy108/CPU6DFND.wav",
-      "killed": "asylum-legacy108/CPU6KILL.wav",
-      "move": "asylum-legacy108/CPU6MOVE.wav",
-      "wince": "asylum-legacy108/CPU6WNCE.wav"
-    },
-    "abilities": {
-      "summons40HP": {
-        "val": 50
-      }
-    },
-    "description": "Shadowmares have a 50% chance to prevent a susceptible target from retaliating through Demonic Eyes. Once per battle they can raise permanent Apparitions from eligible allied corpses, with a budget of 50 HP per Shadowmare. Veterans gain Death Stare and may cast Death Ripple before attacking, which can harm living allies too."
-  },
-  "asylum-town:sorrowphanton": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST4U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC184.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS184Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL184Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.5,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS4ATTK.wav",
-      "defend": "asylum-legacy108/CPS4DFND.wav",
-      "killed": "asylum-legacy108/CPS4KILL.wav",
-      "move": "asylum-legacy108/CPS4MOVE.wav",
-      "wince": "asylum-legacy108/CPS4WNCE.wav"
-    },
-    "name": {
-      "plural": "Sorrow Apparitions",
-      "singular": "Sorrow Apparition"
-    },
-    "description": "Sorrow Apparitions are upgraded flying undead. Their attacks inflict Sorrow on susceptible targets. Veterans gain the same pre-attack Weakness and Misfortune effects as Apparitions and up to 60% magic resistance."
-  },
-  "asylum-town:soulcrus": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST5U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC186.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS186Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL186Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU5ATTK.wav",
-      "defend": "asylum-legacy108/CPU5DFND.wav",
-      "killed": "asylum-legacy108/CPU5KILL.wav",
-      "move": "asylum-legacy108/CPU5MOVE.wav",
-      "wince": "asylum-legacy108/CPU5WNCE.wav"
-    },
-    "abilities#override": {
-      "noMorale": {
-        "type": "NO_MORALE"
-      },
-      "noMind": {
-        "type": "MIND_IMMUNITY"
-      },
-      "Spirit": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeAll",
-        "val": 25
-      },
-      "extraAttack": {
-        "type": "ADDITIONAL_ATTACK",
-        "val": 1
-      }
-    },
-    "description": "Soul Crusaders in Legacy 1.08 attack twice and reduce incoming physical damage by 25%. They ignore morale and mind spells."
-  },
-  "asylum-town:spiritcrus": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST5.def",
-      "map": "asylum-legacy108/map/creatures/AVWC185.def",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS185Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL185Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS5ATTK.wav",
-      "defend": "asylum-legacy108/CPS5DFND.wav",
-      "killed": "asylum-legacy108/CPS5KILL.wav",
-      "move": "asylum-legacy108/CPS5MOVE.wav",
-      "wince": "asylum-legacy108/CPS5WNCE.wav"
-    }
-  },
-  "asylum-town:voidwalker": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST7U.def",
-      "map": "asylum-legacy108/map/creatures/AVWC190.DEF",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS190Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPRL190Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPU7ATTK.wav",
-      "defend": "asylum-legacy108/CPU7DFND.wav",
-      "killed": "asylum-legacy108/CPU7KILL.wav",
-      "move": "asylum-legacy108/CPU7MOVE.wav",
-      "wince": "asylum-legacy108/CPU7WNCE.wav",
-      "startMoving": "asylum-legacy108/CPU7EXT1.wav",
-      "endMoving": "asylum-legacy108/CPU7EXT2.wav"
-    }
-  },
-  "asylum-town:winddancer": {
-    "graphics#override": {
-      "animation": "asylum-legacy108/battle/creatures/CPST2.def",
-      "map": "asylum-legacy108/map/creatures/AVWC179.DEF",
-      "iconSmall": "asylum-legacy108/iconsSmall/creatures/CPRS179Y.png",
-      "iconLarge": "asylum-legacy108/iconsBig/creatures/CPrL179Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "sound#override": {
-      "attack": "asylum-legacy108/CPS2ATTK.wav",
-      "defend": "asylum-legacy108/CPS2DFND.wav",
-      "killed": "asylum-legacy108/CPS2KILL.wav",
-      "move": "asylum-legacy108/CPS2MOVE.wav",
-      "wince": "asylum-legacy108/CPS2WNCE.wav"
-    },
-    "advMapAmount": {
-      "max": 30,
-      "min": 25
-    }
-  }
+	"asylum-town:acommander" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/acommander.def",
+			"map" : "asylum-legacy108/map/creatures/mapacommander.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/acommander.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/acommander.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "asylum-legacy108/battle/creatures/projectile/shot247.def",
+				"attackClimaxFrame" : 6,
+				"offset" : {
+					"lowerX" : 42,
+					"lowerY" : -83,
+					"middleX" : 42,
+					"middleY" : -83,
+					"upperX" : 42,
+					"upperY" : -83
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound#override" : {
+			"attack" : "MGELATTK.wav",
+			"defend" : "MGELDFND.wav",
+			"killed" : "MGELKILL.wav",
+			"move" : "MGELMOVE.wav",
+			"shoot" : "STORSHOT.wav",
+			"wince" : "MGELWNCE.wav"
+		},
+		"name" : {
+			"plural" : "Phantom Creators",
+			"singular" : "Phantom Creator"
+		},
+		"aiValue" : 1021,
+		"fightValue" : 916,
+		"hitPoints" : 60,
+		"speed" : 5,
+		"damage" : {
+			"max" : 15,
+			"min" : 5
+		},
+		"growth" : 1,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			}
+		},
+		"description" : "The Phantom Creator is the historical commander of Asylum. It begins with 60 HP and can shoot 24 times. It retains 5% innate magic resistance and casts Expert Bloodlust."
+	},
+	"asylum-town:asnightmare" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST6.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC187.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS187Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL187Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS6ATTK.wav",
+			"defend" : "asylum-legacy108/CPS6DFND.wav",
+			"killed" : "asylum-legacy108/CPS6KILL.wav",
+			"move" : "asylum-legacy108/CPS6MOVE.wav",
+			"wince" : "asylum-legacy108/CPS6WNCE.wav"
+		}
+	},
+	"asylum-town:darkguard" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST1U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC178.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS178Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPRL178Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU1ATTK.wav",
+			"defend" : "asylum-legacy108/CPU1DFND.wav",
+			"killed" : "asylum-legacy108/CPU1KILL.wav",
+			"move" : "asylum-legacy108/CPU1Move.wav",
+			"wince" : "asylum-legacy108/CPU1WNCE.wav"
+		}
+	},
+	"asylum-town:darksquire" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST1.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC177.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS177Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPRL177Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS1Attk.wav",
+			"defend" : "asylum-legacy108/CPS1Dfnd.wav",
+			"killed" : "asylum-legacy108/CPS1Kill.wav",
+			"move" : "asylum-legacy108/CPS1Move.wav",
+			"wince" : "asylum-legacy108/CPS1Wnce.wav"
+		}
+	},
+	"asylum-town:phantomhunter" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST3U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC182.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS182Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPRL182Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "PELFX.DEF",
+				"attackClimaxFrame" : 7,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU3ATTK.wav",
+			"defend" : "asylum-legacy108/CPU3DFND.wav",
+			"killed" : "asylum-legacy108/CPU3KILL.wav",
+			"move" : "asylum-legacy108/CPU3MOVE.wav",
+			"shoot" : "asylum-legacy108/CPU3SHOT.wav",
+			"wince" : "asylum-legacy108/CPU3WNCE.wav"
+		}
+	},
+	"asylum-town:plwalker" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST7.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC189.DEF",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CprS189Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL189Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS7ATTK.wav",
+			"defend" : "asylum-legacy108/CPS7DFND.wav",
+			"killed" : "asylum-legacy108/CPS7KILL.wav",
+			"move" : "asylum-legacy108/CPS7MOVE.wav",
+			"wince" : "asylum-legacy108/CPS7WNCE.wav",
+			"startMoving" : "asylum-legacy108/CPS7EXT1.wav",
+			"endMoving" : "asylum-legacy108/CPS7EXT2.wav"
+		}
+	},
+	"asylum-town:sadphanton" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST4.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC183.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS183Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL183Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS4ATTK.wav",
+			"defend" : "asylum-legacy108/CPS4DFND.wav",
+			"killed" : "asylum-legacy108/CPS4KILL.wav",
+			"move" : "asylum-legacy108/CPS4MOVE.wav",
+			"wince" : "asylum-legacy108/CPS4WNCE.wav"
+		}
+	},
+	"asylum-town:shadowdancer" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST2U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC180.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS180Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL180Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU2ATTK.wav",
+			"defend" : "asylum-legacy108/CPU2DFND.wav",
+			"killed" : "asylum-legacy108/CPU2KILL.wav",
+			"move" : "asylum-legacy108/CPU2MOVE.wav",
+			"wince" : "asylum-legacy108/CPU2WNCE.wav"
+		}
+	},
+	"asylum-town:shadowhunter" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST3.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC181.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS181Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPRL181Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "PELFX.DEF",
+				"attackClimaxFrame" : 7,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS3ATTK.wav",
+			"defend" : "asylum-legacy108/CPS3DFND.wav",
+			"killed" : "asylum-legacy108/CPS3KILL.wav",
+			"move" : "asylum-legacy108/CPS3MOVE.wav",
+			"shoot" : "asylum-legacy108/CPS3SHOT.wav",
+			"wince" : "asylum-legacy108/CPS3WNCE.wav"
+		}
+	},
+	"asylum-town:shadowmare" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST6U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC188.DEF",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS188Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL188Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU6ATTK.wav",
+			"defend" : "asylum-legacy108/CPU6DFND.wav",
+			"killed" : "asylum-legacy108/CPU6KILL.wav",
+			"move" : "asylum-legacy108/CPU6MOVE.wav",
+			"wince" : "asylum-legacy108/CPU6WNCE.wav"
+		},
+		"abilities" : {
+			"summons40HP" : {
+				"val" : 50
+			}
+		},
+		"description" : "Shadowmares have a 50% chance to prevent a susceptible target from retaliating through Demonic Eyes. Once per battle they can raise permanent Apparitions from eligible allied corpses, with a budget of 50 HP per Shadowmare. Veterans gain Death Stare and may cast Death Ripple before attacking, which can harm living allies too."
+	},
+	"asylum-town:sorrowphanton" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST4U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC184.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS184Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL184Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS4ATTK.wav",
+			"defend" : "asylum-legacy108/CPS4DFND.wav",
+			"killed" : "asylum-legacy108/CPS4KILL.wav",
+			"move" : "asylum-legacy108/CPS4MOVE.wav",
+			"wince" : "asylum-legacy108/CPS4WNCE.wav"
+		},
+		"name" : {
+			"plural" : "Sorrow Apparitions",
+			"singular" : "Sorrow Apparition"
+		},
+		"description" : "Sorrow Apparitions are upgraded flying undead. Their attacks inflict Sorrow on susceptible targets. Veterans gain the same pre-attack Weakness and Misfortune effects as Apparitions and up to 60% magic resistance."
+	},
+	"asylum-town:soulcrus" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST5U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC186.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS186Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL186Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU5ATTK.wav",
+			"defend" : "asylum-legacy108/CPU5DFND.wav",
+			"killed" : "asylum-legacy108/CPU5KILL.wav",
+			"move" : "asylum-legacy108/CPU5MOVE.wav",
+			"wince" : "asylum-legacy108/CPU5WNCE.wav"
+		},
+		"abilities#override" : {
+			"noMorale" : {
+				"type" : "NO_MORALE"
+			},
+			"noMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"Spirit" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeAll",
+				"val" : 25
+			},
+			"extraAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1
+			}
+		},
+		"description" : "Soul Crusaders in Legacy 1.08 attack twice and reduce incoming physical damage by 25%. They ignore morale and mind spells."
+	},
+	"asylum-town:spiritcrus" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST5.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC185.def",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS185Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL185Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS5ATTK.wav",
+			"defend" : "asylum-legacy108/CPS5DFND.wav",
+			"killed" : "asylum-legacy108/CPS5KILL.wav",
+			"move" : "asylum-legacy108/CPS5MOVE.wav",
+			"wince" : "asylum-legacy108/CPS5WNCE.wav"
+		}
+	},
+	"asylum-town:voidwalker" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST7U.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC190.DEF",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS190Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPRL190Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPU7ATTK.wav",
+			"defend" : "asylum-legacy108/CPU7DFND.wav",
+			"killed" : "asylum-legacy108/CPU7KILL.wav",
+			"move" : "asylum-legacy108/CPU7MOVE.wav",
+			"wince" : "asylum-legacy108/CPU7WNCE.wav",
+			"startMoving" : "asylum-legacy108/CPU7EXT1.wav",
+			"endMoving" : "asylum-legacy108/CPU7EXT2.wav"
+		}
+	},
+	"asylum-town:winddancer" : {
+		"graphics#override" : {
+			"animation" : "asylum-legacy108/battle/creatures/CPST2.def",
+			"map" : "asylum-legacy108/map/creatures/AVWC179.DEF",
+			"iconSmall" : "asylum-legacy108/iconsSmall/creatures/CPRS179Y.png",
+			"iconLarge" : "asylum-legacy108/iconsBig/creatures/CPrL179Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"sound#override" : {
+			"attack" : "asylum-legacy108/CPS2ATTK.wav",
+			"defend" : "asylum-legacy108/CPS2DFND.wav",
+			"killed" : "asylum-legacy108/CPS2KILL.wav",
+			"move" : "asylum-legacy108/CPS2MOVE.wav",
+			"wince" : "asylum-legacy108/CPS2WNCE.wav"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 25
+		}
+	}
 }

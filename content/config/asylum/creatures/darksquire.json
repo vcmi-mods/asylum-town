@@ -1,6 +1,6 @@
 {
 	"darksquire" : {
-    "description": "The Dark Squire forms the first line of Asylum’s army. Immune to mind spells and unaffected by morale, these fighters become tougher with experience, gaining up to 20% physical damage reduction.",
+		"description" : "The Dark Squire forms the first line of Asylum’s army. Immune to mind spells and unaffected by morale, these fighters become tougher with experience, gaining up to 20% physical damage reduction.",
 		"name" : {
 			"plural" : "Dark Squires",
 			"singular" : "Dark Squire"

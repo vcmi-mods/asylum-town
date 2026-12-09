@@ -1,6 +1,6 @@
 {
 	"soulcrus" : {
-    "description": "Soul Crusaders trade some protection for greater offensive power. They reduce physical damage taken by 25% and have a 50% chance to deal double damage. They ignore morale and mind spells.",
+		"description" : "Soul Crusaders trade some protection for greater offensive power. They reduce physical damage taken by 25% and have a 50% chance to deal double damage. They ignore morale and mind spells.",
 		"name" : {
 			"plural" : "Soul Crusaders",
 			"singular" : "Soul Crusader"

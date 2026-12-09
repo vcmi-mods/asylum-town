@@ -1,171 +1,171 @@
 {
-  "asylum-town:a_alach": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/alach/UN32T196.png",
-      "specialtyLarge": "asylum-legacy108/heroes/alach/UN44T196.png",
-      "large": "asylum-legacy108/heroes/alach/HPL000PF.png",
-      "small": "asylum-legacy108/heroes/alach/HPS000PF.png"
-    }
-  },
-  "asylum-town:b_pauline": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/pauline/UN32T197.png",
-      "specialtyLarge": "asylum-legacy108/heroes/pauline/UN44T197.png",
-      "large": "asylum-legacy108/heroes/pauline/HPL001PF.png",
-      "small": "asylum-legacy108/heroes/pauline/HPS001PF.png"
-    },
-    "army": [
-      {
-        "creature": "asylum-town:darksquire",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "asylum-town:winddancer",
-        "max": 8,
-        "min": 5
-      },
-      {
-        "creature": "asylum-town:shadowhunter",
-        "max": 5,
-        "min": 3
-      }
-    ]
-  },
-  "asylum-town:c_harker": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/harker/UN32T198.png",
-      "specialtyLarge": "asylum-legacy108/heroes/harker/UN44T198.png",
-      "large": "asylum-legacy108/heroes/harker/HPL002PF.png",
-      "small": "asylum-legacy108/heroes/harker/HPS002PF.png"
-    }
-  },
-  "asylum-town:d_sisElisa": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/sisElisa/UN32T199.png",
-      "specialtyLarge": "asylum-legacy108/heroes/sisElisa/UN44T199.png",
-      "large": "asylum-legacy108/heroes/sisElisa/HPL003PF.png",
-      "small": "asylum-legacy108/heroes/sisElisa/HPS003PF.png"
-    }
-  },
-  "asylum-town:e_renner": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/renner/UN32T200.png",
-      "specialtyLarge": "asylum-legacy108/heroes/renner/UN44T200.png",
-      "large": "asylum-legacy108/heroes/renner/HPL004PF.png",
-      "small": "asylum-legacy108/heroes/renner/HPS004PF.png"
-    }
-  },
-  "asylum-town:f_judith": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/judith/UN32T201.png",
-      "specialtyLarge": "asylum-legacy108/heroes/judith/UN44T201.png",
-      "large": "asylum-legacy108/heroes/judith/HPL005PF.png",
-      "small": "asylum-legacy108/heroes/judith/HPS005PF.png"
-    }
-  },
-  "asylum-town:g_stacia": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/stacia/UN32T202.png",
-      "specialtyLarge": "asylum-legacy108/heroes/stacia/UN44T202.png",
-      "large": "asylum-legacy108/heroes/stacia/HPL006PF.png",
-      "small": "asylum-legacy108/heroes/stacia/HPS006PF.png"
-    }
-  },
-  "asylum-town:h_karth": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/karth/UN32T203.png",
-      "specialtyLarge": "asylum-legacy108/heroes/karth/UN44T203.png",
-      "large": "asylum-legacy108/heroes/karth/HPL007PF.png",
-      "small": "asylum-legacy108/heroes/karth/HPS007PF.png"
-    }
-  },
-  "asylum-town:i_kaspar": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/kaspar/UN32T204.png",
-      "specialtyLarge": "asylum-legacy108/heroes/kaspar/UN44T204.png",
-      "large": "asylum-legacy108/heroes/kaspar/HPL000MN.png",
-      "small": "asylum-legacy108/heroes/kaspar/HPS000MN.png"
-    }
-  },
-  "asylum-town:j_mog": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/mog/UN32T205.png",
-      "specialtyLarge": "asylum-legacy108/heroes/mog/UN44T205.png",
-      "large": "asylum-legacy108/heroes/mog/HPL001MN.png",
-      "small": "asylum-legacy108/heroes/mog/HPS001MN.png"
-    }
-  },
-  "asylum-town:k_viola": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/viola/UN32T206.png",
-      "specialtyLarge": "asylum-legacy108/heroes/viola/UN44T206.png",
-      "large": "asylum-legacy108/heroes/viola/HPL002MN.png",
-      "small": "asylum-legacy108/heroes/viola/HPS002MN.png"
-    },
-    "specialty": {
-      "spellScalingVal": 3
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the maximum total health affected by Hypnotize by 3% for every full group of hero levels equal to the target creature tier."
-      }
-    }
-  },
-  "asylum-town:l_brigid": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/brigid/UN32T207.png",
-      "specialtyLarge": "asylum-legacy108/heroes/brigid/UN44T207.png",
-      "large": "asylum-legacy108/heroes/brigid/HPL003MN.png",
-      "small": "asylum-legacy108/heroes/brigid/HPS003MN.png"
-    }
-  },
-  "asylum-town:m_mona": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/mona/UN32T208.png",
-      "specialtyLarge": "asylum-legacy108/heroes/mona/UN44T208.png",
-      "large": "asylum-legacy108/heroes/mona/HPL004MN.png",
-      "small": "asylum-legacy108/heroes/mona/HPS004MN.png"
-    }
-  },
-  "asylum-town:n_jezebel": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/jezebel/UN32T209.png",
-      "specialtyLarge": "asylum-legacy108/heroes/jezebel/UN44T209.png",
-      "large": "asylum-legacy108/heroes/jezebel/HPL005MN.png",
-      "small": "asylum-legacy108/heroes/jezebel/HPS005MN.png"
-    }
-  },
-  "asylum-town:o_margareta": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/margareta/UN32T210.png",
-      "specialtyLarge": "asylum-legacy108/heroes/margareta/UN44T210.png",
-      "large": "asylum-legacy108/heroes/margareta/HPL006MN.png",
-      "small": "asylum-legacy108/heroes/margareta/HPS006MN.png"
-    }
-  },
-  "asylum-town:p_Lynn": {
-    "images": {
-      "specialtySmall": "asylum-legacy108/heroes/lynn/UN32T211.png",
-      "specialtyLarge": "asylum-legacy108/heroes/lynn/UN44T211.png",
-      "large": "asylum-legacy108/heroes/lynn/HPL007MN.png",
-      "small": "asylum-legacy108/heroes/lynn/HPS007MN.png"
-    },
-    "specialty#override": {
-      "bonuses": {
-        "sorrow": {
-          "type": "SPECIAL_FIXED_VALUE_ENCHANT",
-          "subtype": "sorrow",
-          "addInfo": -2
-        }
-      }
-    },
-    "texts": {
-      "specialty": {
-        "description": "Casts Sorrow with Expert effects, but the number of targets depends on Earth Magic mastery.",
-        "tooltip": "Spell bonus: Sorrow",
-        "name": "Sorrow"
-      }
-    }
-  }
+	"asylum-town:a_alach" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/alach/UN32T196.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/alach/UN44T196.png",
+			"large" : "asylum-legacy108/heroes/alach/HPL000PF.png",
+			"small" : "asylum-legacy108/heroes/alach/HPS000PF.png"
+		}
+	},
+	"asylum-town:b_pauline" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/pauline/UN32T197.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/pauline/UN44T197.png",
+			"large" : "asylum-legacy108/heroes/pauline/HPL001PF.png",
+			"small" : "asylum-legacy108/heroes/pauline/HPS001PF.png"
+		},
+		"army" : [
+			{
+				"creature" : "asylum-town:darksquire",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "asylum-town:winddancer",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "asylum-town:shadowhunter",
+				"max" : 5,
+				"min" : 3
+			}
+		]
+	},
+	"asylum-town:c_harker" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/harker/UN32T198.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/harker/UN44T198.png",
+			"large" : "asylum-legacy108/heroes/harker/HPL002PF.png",
+			"small" : "asylum-legacy108/heroes/harker/HPS002PF.png"
+		}
+	},
+	"asylum-town:d_sisElisa" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/sisElisa/UN32T199.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/sisElisa/UN44T199.png",
+			"large" : "asylum-legacy108/heroes/sisElisa/HPL003PF.png",
+			"small" : "asylum-legacy108/heroes/sisElisa/HPS003PF.png"
+		}
+	},
+	"asylum-town:e_renner" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/renner/UN32T200.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/renner/UN44T200.png",
+			"large" : "asylum-legacy108/heroes/renner/HPL004PF.png",
+			"small" : "asylum-legacy108/heroes/renner/HPS004PF.png"
+		}
+	},
+	"asylum-town:f_judith" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/judith/UN32T201.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/judith/UN44T201.png",
+			"large" : "asylum-legacy108/heroes/judith/HPL005PF.png",
+			"small" : "asylum-legacy108/heroes/judith/HPS005PF.png"
+		}
+	},
+	"asylum-town:g_stacia" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/stacia/UN32T202.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/stacia/UN44T202.png",
+			"large" : "asylum-legacy108/heroes/stacia/HPL006PF.png",
+			"small" : "asylum-legacy108/heroes/stacia/HPS006PF.png"
+		}
+	},
+	"asylum-town:h_karth" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/karth/UN32T203.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/karth/UN44T203.png",
+			"large" : "asylum-legacy108/heroes/karth/HPL007PF.png",
+			"small" : "asylum-legacy108/heroes/karth/HPS007PF.png"
+		}
+	},
+	"asylum-town:i_kaspar" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/kaspar/UN32T204.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/kaspar/UN44T204.png",
+			"large" : "asylum-legacy108/heroes/kaspar/HPL000MN.png",
+			"small" : "asylum-legacy108/heroes/kaspar/HPS000MN.png"
+		}
+	},
+	"asylum-town:j_mog" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/mog/UN32T205.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/mog/UN44T205.png",
+			"large" : "asylum-legacy108/heroes/mog/HPL001MN.png",
+			"small" : "asylum-legacy108/heroes/mog/HPS001MN.png"
+		}
+	},
+	"asylum-town:k_viola" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/viola/UN32T206.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/viola/UN44T206.png",
+			"large" : "asylum-legacy108/heroes/viola/HPL002MN.png",
+			"small" : "asylum-legacy108/heroes/viola/HPS002MN.png"
+		},
+		"specialty" : {
+			"spellScalingVal" : 3
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the maximum total health affected by Hypnotize by 3% for every full group of hero levels equal to the target creature tier."
+			}
+		}
+	},
+	"asylum-town:l_brigid" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/brigid/UN32T207.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/brigid/UN44T207.png",
+			"large" : "asylum-legacy108/heroes/brigid/HPL003MN.png",
+			"small" : "asylum-legacy108/heroes/brigid/HPS003MN.png"
+		}
+	},
+	"asylum-town:m_mona" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/mona/UN32T208.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/mona/UN44T208.png",
+			"large" : "asylum-legacy108/heroes/mona/HPL004MN.png",
+			"small" : "asylum-legacy108/heroes/mona/HPS004MN.png"
+		}
+	},
+	"asylum-town:n_jezebel" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/jezebel/UN32T209.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/jezebel/UN44T209.png",
+			"large" : "asylum-legacy108/heroes/jezebel/HPL005MN.png",
+			"small" : "asylum-legacy108/heroes/jezebel/HPS005MN.png"
+		}
+	},
+	"asylum-town:o_margareta" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/margareta/UN32T210.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/margareta/UN44T210.png",
+			"large" : "asylum-legacy108/heroes/margareta/HPL006MN.png",
+			"small" : "asylum-legacy108/heroes/margareta/HPS006MN.png"
+		}
+	},
+	"asylum-town:p_Lynn" : {
+		"images" : {
+			"specialtySmall" : "asylum-legacy108/heroes/lynn/UN32T211.png",
+			"specialtyLarge" : "asylum-legacy108/heroes/lynn/UN44T211.png",
+			"large" : "asylum-legacy108/heroes/lynn/HPL007MN.png",
+			"small" : "asylum-legacy108/heroes/lynn/HPS007MN.png"
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"sorrow" : {
+					"type" : "SPECIAL_FIXED_VALUE_ENCHANT",
+					"subtype" : "sorrow",
+					"addInfo" : -2
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Sorrow with Expert effects, but the number of targets depends on Earth Magic mastery.",
+				"tooltip" : "Spell bonus: Sorrow",
+				"name" : "Sorrow"
+			}
+		}
+	}
 }

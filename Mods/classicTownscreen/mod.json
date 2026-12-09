@@ -1,21 +1,21 @@
 {
-  "name": "Classic Townscreen (1.08)",
-  "description": "Historical 1.08 town graphics; Modern mechanics unchanged.",
-  "author": "Just Ben Yan; Asylum Legacies QA",
-  "version": "1.0",
-  "modType": "Graphical",
-  "keepDisabled": true,
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "factions": [
-    "config/townscreen.json"
-  ],
-  "conflicts": [
-    "asylum-town.legacy108"
-  ],
-  "polish": {
-    "name": "Klasyczny widok miasta",
-    "description": "Historyczny widok miasta z wersji 1.08, bez zmian współczesnej mechaniki."
-  }
+	"name" : "Classic Townscreen (1.08)",
+	"description" : "Historical 1.08 town graphics; Modern mechanics unchanged.",
+	"author" : "Just Ben Yan; Asylum Legacies QA",
+	"version" : "1.0",
+	"modType" : "Graphical",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"factions" : [
+		"config/townscreen.json"
+	],
+	"conflicts" : [
+		"asylum-town.legacy108"
+	],
+	"polish" : {
+		"name" : "Klasyczny widok miasta",
+		"description" : "Historyczny widok miasta z wersji 1.08, bez zmian współczesnej mechaniki."
+	}
 }

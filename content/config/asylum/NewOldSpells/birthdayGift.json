@@ -1,67 +1,67 @@
 {
-  "birthdayGift": {
-    "type": "ability",
-    "name": "Gift",
-    "school": {
-      "air": false,
-      "earth": false,
-      "fire": true,
-      "water": false
-    },
-    "level": 5,
-    "power": 10,
-    "defaultGainChance": 0,
-    "gainChance": {
-      "castle": 0,
-      "rampart": 0,
-      "conflux": 0
-    },
-    "animation": {
-      "hit": [
-        "NewOldSpells/BirthdayCake.def"
-      ]
-    },
-    "flags": {
-      "damage": true,
-      "negative": true
-    },
-    "graphics": {
-      "iconBook": "NewOldSpells/Seduced.png",
-      "iconScroll": "NewOldSpells/Seduced1.png",
-      "iconScenarioBonus": "NewOldSpells/Seduced2.png",
-      "iconEffect": "NewOldSpells/Seduced3.png"
-    },
-    "sounds": {
-      "cast": "FIREBLST"
-    },
-    "targetType": "CREATURE",
-    "levels": {
-      "base": {
-        "range": "0-1",
-        "battleEffects": {
-          "directDamage": {
-            "type": "core:damage",
-            "ignoreImmunity": true
-          }
-        },
-        "targetModifier": {
-          "smart": false
-        },
-        "cost": 0,
-        "power": 10
-      },
-      "none": {
-        "description": "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
-      },
-      "basic": {
-        "description": "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
-      },
-      "advanced": {
-        "description": "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
-      },
-      "expert": {
-        "description": "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
-      }
-    }
-  }
+	"birthdayGift" : {
+		"type" : "ability",
+		"name" : "Gift",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : true,
+			"water" : false
+		},
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
+		},
+		"animation" : {
+			"hit" : [
+				"NewOldSpells/BirthdayCake.def"
+			]
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true
+		},
+		"graphics" : {
+			"iconBook" : "NewOldSpells/Seduced.png",
+			"iconScroll" : "NewOldSpells/Seduced1.png",
+			"iconScenarioBonus" : "NewOldSpells/Seduced2.png",
+			"iconEffect" : "NewOldSpells/Seduced3.png"
+		},
+		"sounds" : {
+			"cast" : "FIREBLST"
+		},
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"range" : "0-1",
+				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage",
+						"ignoreImmunity" : true
+					}
+				},
+				"targetModifier" : {
+					"smart" : false
+				},
+				"cost" : 0,
+				"power" : 10
+			},
+			"none" : {
+				"description" : "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
+			},
+			"basic" : {
+				"description" : "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
+			},
+			"advanced" : {
+				"description" : "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
+			},
+			"expert" : {
+				"description" : "{Gift}\n\nThe Jester explodes after attacking, damaging nearby stacks on either side, including its own stack. Spell immunity is bypassed, but damage reduction still applies."
+			}
+		}
+	}
 }

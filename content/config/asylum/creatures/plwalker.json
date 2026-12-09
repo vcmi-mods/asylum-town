@@ -1,6 +1,6 @@
 {
 	"plwalker" : {
-    "description": "Planeswalkers teleport across the battlefield and prevent retaliation. Their attacks benefit from the equivalent of Expert Slayer. They ignore morale and mind spells.",
+		"description" : "Planeswalkers teleport across the battlefield and prevent retaliation. Their attacks benefit from the equivalent of Expert Slayer. They ignore morale and mind spells.",
 		"name" : {
 			"plural" : "Planeswalkers",
 			"singular" : "Planeswalker"

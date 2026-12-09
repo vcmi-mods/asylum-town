@@ -1,207 +1,207 @@
 {
-  "asnightmare": {
-    "description": "Nightmares are fearsome melee mounts, immune to mind spells and unaffected by morale. Experienced stacks gain Death Stare: each attacker has a 5–15% chance to contribute an extra kill after a melee attack, subject to the ability’s cap and target immunities. Veterans also gain additional retaliations.",
-    "name": {
-      "plural": "Nightmares",
-      "singular": "Nightmare"
-    },
-    "advMapAmount": {
-      "max": 12,
-      "min": 5
-    },
-    "faction": "asylum",
-    "aiValue": 1438,
-    "attack": 16,
-    "cost": {
-      "gold": 1000
-    },
-    "damage": {
-      "max": 19,
-      "min": 15
-    },
-    "defense": 17,
-    "fightValue": 1255,
-    "graphics": {
-      "animation": "asylum/battle/creatures/CPST6.def",
-      "map": "asylum/map/creatures/AVWC187.def",
-      "iconSmall": "asylum/iconsSmall/creatures/CPRS187Y.png",
-      "iconLarge": "asylum/iconsBig/creatures/CPRL187Y.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "doubleWide": true,
-    "growth": 2,
-    "hitPoints": 80,
-    "level": 6,
-    "upgrades": [
-      "shadowmare"
-    ],
-    "sound": {
-      "attack": "asylum/CPS6ATTK.wav",
-      "defend": "asylum/CPS6DFND.wav",
-      "killed": "asylum/CPS6KILL.wav",
-      "move": "asylum/CPS6MOVE.wav",
-      "wince": "asylum/CPS6WNCE.wav"
-    },
-    "speed": 8,
-    "abilities": {
-      "noMorale": {
-        "type": "NO_MORALE"
-      },
-      "noMind": {
-        "type": "MIND_IMMUNITY"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.attack"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.defence"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "deathStare",
-          "type": "BATTLE_EVENT_TRIGGER",
-          "addInfo": {
-            "situation": "melee"
-          }
-        },
-        "values": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          15
-        ]
-      },
-      {
-        "bonus": {
-          "type": "ADDITIONAL_RETALIATION"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  }
+	"asnightmare" : {
+		"description" : "Nightmares are fearsome melee mounts, immune to mind spells and unaffected by morale. Experienced stacks gain Death Stare: each attacker has a 5–15% chance to contribute an extra kill after a melee attack, subject to the ability’s cap and target immunities. Veterans also gain additional retaliations.",
+		"name" : {
+			"plural" : "Nightmares",
+			"singular" : "Nightmare"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
+		},
+		"faction" : "asylum",
+		"aiValue" : 1438,
+		"attack" : 16,
+		"cost" : {
+			"gold" : 1000
+		},
+		"damage" : {
+			"max" : 19,
+			"min" : 15
+		},
+		"defense" : 17,
+		"fightValue" : 1255,
+		"graphics" : {
+			"animation" : "asylum/battle/creatures/CPST6.def",
+			"map" : "asylum/map/creatures/AVWC187.def",
+			"iconSmall" : "asylum/iconsSmall/creatures/CPRS187Y.png",
+			"iconLarge" : "asylum/iconsBig/creatures/CPRL187Y.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 2,
+		"hitPoints" : 80,
+		"level" : 6,
+		"upgrades" : [
+			"shadowmare"
+		],
+		"sound" : {
+			"attack" : "asylum/CPS6ATTK.wav",
+			"defend" : "asylum/CPS6DFND.wav",
+			"killed" : "asylum/CPS6KILL.wav",
+			"move" : "asylum/CPS6MOVE.wav",
+			"wince" : "asylum/CPS6WNCE.wav"
+		},
+		"speed" : 8,
+		"abilities" : {
+			"noMorale" : {
+				"type" : "NO_MORALE"
+			},
+			"noMind" : {
+				"type" : "MIND_IMMUNITY"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "deathStare",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"addInfo" : {
+						"situation" : "melee"
+					}
+				},
+				"values" : [
+					5,
+					6,
+					7,
+					8,
+					9,
+					10,
+					11,
+					12,
+					13,
+					15
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

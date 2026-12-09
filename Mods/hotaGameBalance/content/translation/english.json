@@ -1,9 +1,9 @@
 {
-  "hero.asylum-town.b_pauline.specialty.description": "Increases the Speed of Shadow Hunters and Phantom Hunters by 1 and their base Attack and Defense by 20% for every full group of 3 hero levels.",
-  "hero.asylum-town.c_harker.specialty.description": "Increases the Speed of Dark Squires and Dark Guards by 1 and their base Attack and Defense by 10% for every full group of 1 hero levels.",
-  "hero.asylum-town.d_sisElisa.specialty.description": "Increases the Speed of Wind Dancers and Shadow Dancers by 1 and their base Attack and Defense by 20% for every full group of 2 hero levels.",
-  "hero.asylum-town.e_renner.specialty.description": "Increases the Speed of Apparitions and their upgrades by 1 and their base Attack and Defense by 20% for every full group of 4 hero levels.",
-  "hero.asylum-town.f_judith.specialty.description": "Increases the Speed of Spirit Crusaders and Soul Crusaders by 1 and their base Attack and Defense by 20% for every full group of 5 hero levels.",
-  "hero.asylum-town.g_stacia.specialty.description": "Increases the Speed of Nightmares and Shadowmares by 1 and their base Attack and Defense by 20% for every full group of 6 hero levels.",
-  "hero.asylum-town.k_viola.specialty.description": "Increases the maximum total health affected by Hypnotize by 10% for every full group of hero levels equal to the target creature tier."
+	"hero.asylum-town.b_pauline.specialty.description" : "Increases the Speed of Shadow Hunters and Phantom Hunters by 1 and their base Attack and Defense by 20% for every full group of 3 hero levels.",
+	"hero.asylum-town.c_harker.specialty.description" : "Increases the Speed of Dark Squires and Dark Guards by 1 and their base Attack and Defense by 10% for every full group of 1 hero levels.",
+	"hero.asylum-town.d_sisElisa.specialty.description" : "Increases the Speed of Wind Dancers and Shadow Dancers by 1 and their base Attack and Defense by 20% for every full group of 2 hero levels.",
+	"hero.asylum-town.e_renner.specialty.description" : "Increases the Speed of Apparitions and their upgrades by 1 and their base Attack and Defense by 20% for every full group of 4 hero levels.",
+	"hero.asylum-town.f_judith.specialty.description" : "Increases the Speed of Spirit Crusaders and Soul Crusaders by 1 and their base Attack and Defense by 20% for every full group of 5 hero levels.",
+	"hero.asylum-town.g_stacia.specialty.description" : "Increases the Speed of Nightmares and Shadowmares by 1 and their base Attack and Defense by 20% for every full group of 6 hero levels.",
+	"hero.asylum-town.k_viola.specialty.description" : "Increases the maximum total health affected by Hypnotize by 10% for every full group of hero levels equal to the target creature tier."
 }

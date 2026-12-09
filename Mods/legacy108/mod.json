@@ -1,44 +1,44 @@
 {
-  "name": "Legacy 1.08",
-  "description": "Historical Asylum graphics and mechanics, adapted to VCMI 1.8. Retains audited Stack Experience and compatibility fixes.",
-  "author": "FF Team, Turbanellos; Just Ben Yan; Asylum Legacies QA",
-  "version": "1.0",
-  "modType": "Mechanics",
-  "keepDisabled": true,
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "conflicts": [
-    "asylum-town.classictownscreen"
-  ],
-  "factions": [
-    "config/town.json"
-  ],
-  "creatures": [
-    "config/creatures.json"
-  ],
-  "heroes": [
-    "config/heroes.json"
-  ],
-  "spells": [
-    "config/spells.json"
-  ],
-  "objects": [
-    "config/dwellings.json"
-  ],
-  "heroClasses": [
-    "config/classes.json"
-  ],
-  "english": {
-    "translations": [
-      "translation/english.json"
-    ]
-  },
-  "polish": {
-    "name": "Legacy 1.08",
-    "description": "Historyczna grafika i mechanika Azylu, dostosowana do VCMI 1.8. Zachowuje poprawki doświadczenia jednostek i kompatybilności.",
-    "translations": [
-      "translation/polish.json"
-    ]
-  }
+	"name" : "Legacy 1.08",
+	"description" : "Historical Asylum graphics and mechanics, adapted to VCMI 1.8. Retains audited Stack Experience and compatibility fixes.",
+	"author" : "FF Team, Turbanellos; Just Ben Yan; Asylum Legacies QA",
+	"version" : "1.0",
+	"modType" : "Mechanics",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"asylum-town.classictownscreen"
+	],
+	"factions" : [
+		"config/town.json"
+	],
+	"creatures" : [
+		"config/creatures.json"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	],
+	"spells" : [
+		"config/spells.json"
+	],
+	"objects" : [
+		"config/dwellings.json"
+	],
+	"heroClasses" : [
+		"config/classes.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"polish" : {
+		"name" : "Legacy 1.08",
+		"description" : "Historyczna grafika i mechanika Azylu, dostosowana do VCMI 1.8. Zachowuje poprawki doświadczenia jednostek i kompatybilności.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	}
 }

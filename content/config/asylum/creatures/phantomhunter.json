@@ -1,6 +1,6 @@
 {
 	"phantomhunter" : {
-    "description": "Phantom Hunters have 24 shots and no distance penalty. They ignore morale and mind spells. From experience rank 5 they receive a recurring basic Shield; higher ranks grant additional retaliations.",
+		"description" : "Phantom Hunters have 24 shots and no distance penalty. They ignore morale and mind spells. From experience rank 5 they receive a recurring basic Shield; higher ranks grant additional retaliations.",
 		"name" : {
 			"plural" : "Phantom Hunters",
 			"singular" : "Phantom Hunter"

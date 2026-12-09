@@ -1,6 +1,6 @@
 {
 	"spiritcrus" : {
-    "description": "Spirit Crusaders withstand physical attacks with an innate 30% damage reduction. They are immune to mind spells and unaffected by morale. Experience further improves their combat statistics.",
+		"description" : "Spirit Crusaders withstand physical attacks with an innate 30% damage reduction. They are immune to mind spells and unaffected by morale. Experience further improves their combat statistics.",
 		"name" : {
 			"plural" : "Spirit Crusaders",
 			"singular" : "Spirit Crusader"

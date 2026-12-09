@@ -1,62 +1,62 @@
 {
-  "summonApps": {
-    "type": "ability",
-    "targetType": "CREATURE",
-    "name": "Rise Apparitions",
-    "school": {},
-    "level": 2,
-    "power": 50,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "animation": {
-      "affect": [
-        "C01SPE0"
-      ]
-    },
-    "sounds": {
-      "cast": "ANIMDEAD"
-    },
-    "levels": {
-      "base": {
-        "description": "",
-        "power": 40,
-        "cost": 1,
-        "range": "0",
-        "battleEffects": {
-          "demonSummon": {
-            "id": "sadphanton",
-            "permanent": true,
-            "type": "core:demonSummon"
-          }
-        },
-        "targetModifier": {
-          "smart": true
-        }
-      },
-      "none": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
-      },
-      "basic": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
-      },
-      "advanced": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
-      },
-      "expert": {
-        "description": "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
-      }
-    },
-    "flags": {
-      "rising": true,
-      "positive": true
-    },
-    "targetCondition": {
-      "noneOf": {
-        "bonus.NON_LIVING": "absolute",
-        "bonus.SIEGE_WEAPON": "absolute",
-        "bonus.GARGOYLE": "absolute",
-        "bonus.MECHANICAL": "absolute"
-      }
-    }
-  }
+	"summonApps" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Rise Apparitions",
+		"school" : {},
+		"level" : 2,
+		"power" : 50,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				"C01SPE0"
+			]
+		},
+		"sounds" : {
+			"cast" : "ANIMDEAD"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "",
+				"power" : 40,
+				"cost" : 1,
+				"range" : "0",
+				"battleEffects" : {
+					"demonSummon" : {
+						"id" : "sadphanton",
+						"permanent" : true,
+						"type" : "core:demonSummon"
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
+			},
+			"basic" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
+			},
+			"advanced" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
+			},
+			"expert" : {
+				"description" : "{Rise Apparitions}\n\nRaises permanent Apparitions from an eligible allied corpse. Each Shadowmare contributes up to 40 health; the original stack size and total health also limit the result."
+			}
+		},
+		"flags" : {
+			"rising" : true,
+			"positive" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.NON_LIVING" : "absolute",
+				"bonus.SIEGE_WEAPON" : "absolute",
+				"bonus.GARGOYLE" : "absolute",
+				"bonus.MECHANICAL" : "absolute"
+			}
+		}
+	}
 }

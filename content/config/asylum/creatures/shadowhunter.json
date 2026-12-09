@@ -1,6 +1,6 @@
 {
 	"shadowhunter" : {
-    "description": "Shadow Hunters provide ranged support with 12 shots. They ignore morale and mind spells. At experience rank 5 they lose the distance penalty; at rank 10 they also ignore the wall penalty.",
+		"description" : "Shadow Hunters provide ranged support with 12 shots. They ignore morale and mind spells. At experience rank 5 they lose the distance penalty; at rank 10 they also ignore the wall penalty.",
 		"name" : {
 			"plural" : "Shadow Hunters",
 			"singular" : "Shadow Hunter"
