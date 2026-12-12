@@ -62,3 +62,9 @@ Testy headless na VCMI `964577d2965ee50ed26e06db5bb209c670377d3d`. QA10A: 38 pe�
 - Both HotA balance modules are automatic Compatibility modules.
 - Opisy Wiki stworzeń PL/EN dla wszystkich 16 identyfikatorów, w tym cztery historyczne nadpisania.
 - Oba submody balansu HotA są automatycznymi modułami Compatibility.
+
+## Collection naming / Nazewnictwo kolekcji
+
+The current launcher names are Asylum Legacy Collection, Asylum – Forgotten Dreams (former Legacy 1.08), and Asylum – Echoes of the Past (former Classic Townscreen). Modern Asylum remains the default. Historical notes above retain their original release terminology. See [English player guide](docs/Asylum_Player_Guide_EN.pdf) and [Polish player guide](docs/Asylum_Player_Guide_PL.pdf).
+
+Aktualne nazwy to Asylum Legacy Collection, Azyl – Zapomniane sny oraz Azyl – Echa przeszłości. Modern pozostaje domyślną edycją. Powyższa historia wydania zachowuje pierwotne nazewnictwo.

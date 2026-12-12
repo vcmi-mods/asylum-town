@@ -1,6 +1,6 @@
 {
-	"name" : "Asylum Legacies",
-	"description" : "Asylum is a haunting realm of dreams and madness. Modern is the default; optional submods restore the historical town screen or the 1.08 mechanics.",
+	"name" : "Asylum Legacy Collection",
+	"description" : "A haunting realm of dreams and madness. Modern Asylum is the default. Choose Forgotten Dreams for historical gameplay or Echoes of the Past for the historical town screen with Modern rules. See the player guides in docs/.",
 	"author" : "Just Ben Yan, no FF team any longer. BGM in Asylum was made by Heroes Orchestra.",
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "2.19",
@@ -188,8 +188,8 @@
 		]
 	},
 	"polish" : {
-		"name" : "Azyl – Legacies",
-		"description" : "Azyl to kraina snów i szaleństwa. Domyślnie działa wersja współczesna; opcjonalne submody przywracają historyczny widok miasta lub mechanikę wersji 1.08.",
+		"name" : "Azyl – Kolekcja dziedzictwa",
+		"description" : "Kraina snów i szaleństwa. Domyślna edycja to Modern Asylum. Zapomniane sny przywracają historyczną mechanikę, a Echa przeszłości dawny ekran miasta bez zmiany mechaniki. Instrukcje znajdują się w docs/.",
 		"translations" : [
 			"translation/polish.json"
 		]
