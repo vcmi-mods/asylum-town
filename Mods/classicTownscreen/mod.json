@@ -1,6 +1,6 @@
 {
-	"name" : "Classic Townscreen (1.08)",
-	"description" : "Historical 1.08 town graphics; Modern mechanics unchanged.",
+	"name" : "Asylum – Echoes of the Past",
+	"description" : "Historical town-screen graphics and animated water with unchanged Modern gameplay. Does not replace creatures, heroes or adventure-map assets. Conflicts with Forgotten Dreams.",
 	"author" : "Just Ben Yan; Asylum Legacies QA",
 	"version" : "1.0",
 	"modType" : "Graphical",
@@ -15,7 +15,7 @@
 		"asylum-town.legacy108"
 	],
 	"polish" : {
-		"name" : "Klasyczny widok miasta",
-		"description" : "Historyczny widok miasta z wersji 1.08, bez zmian współczesnej mechaniki."
+		"name" : "Azyl – Echa przeszłości",
+		"description" : "Historyczny ekran miasta i animowana woda bez zmian współczesnej mechaniki, stworzeń, bohaterów i oprawy mapy przygody. Wyklucza się z Zapomnianymi snami."
 	}
 }

@@ -1,6 +1,6 @@
 {
-	"name" : "Legacy 1.08",
-	"description" : "Historical Asylum graphics and mechanics, adapted to VCMI 1.8. Retains audited Stack Experience and compatibility fixes.",
+	"name" : "Asylum – Forgotten Dreams",
+	"description" : "Historical Asylum art and selected gameplay rules: Swamp terrain, Mental Shackles, Phantom Creator and historical town buildings. Adapted to VCMI 1.8 with audited Stack Experience and compatibility fixes. Conflicts with Echoes of the Past.",
 	"author" : "FF Team, Turbanellos; Just Ben Yan; Asylum Legacies QA",
 	"version" : "1.0",
 	"modType" : "Mechanics",
@@ -35,8 +35,8 @@
 		]
 	},
 	"polish" : {
-		"name" : "Legacy 1.08",
-		"description" : "Historyczna grafika i mechanika Azylu, dostosowana do VCMI 1.8. Zachowuje poprawki doświadczenia jednostek i kompatybilności.",
+		"name" : "Azyl – Zapomniane sny",
+		"description" : "Historyczna oprawa i wybrane zasady Azylu: bagna, Mental Shackles, Phantom Creator i dawne budynki. Zachowuje poprawki Stack Experience i kompatybilności. Wyklucza się z Echami przeszłości.",
 		"translations" : [
 			"translation/polish.json"
 		]

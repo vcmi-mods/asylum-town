@@ -1,6 +1,6 @@
 {
-	"name" : "Legacy 1.08 – HotA Viola adjustment",
-	"description" : "Automatic adjustment of Viola when Legacy 1.08 and HotA Game Balance are both active.",
+	"name" : "Forgotten Dreams – HotA Compatibility",
+	"description" : "Automatic Viola specialization adjustment when Forgotten Dreams and HotA Game Balance are both active. Not a separate gameplay edition.",
 	"author" : "Asylum Legacies QA",
 	"version" : "1.0",
 	"modType" : "Compatibility",
@@ -18,8 +18,8 @@
 		"translations" : [
 			"translation/polish.json"
 		],
-		"name" : "Legacy 1.08 – balans Violi HotA",
-		"description" : "Automatyczna korekta Violi przy jednoczesnym włączeniu Legacy 1.08 i balansu HotA."
+		"name" : "Zapomniane sny – zgodność z HotA",
+		"description" : "Automatyczna korekta specjalności Violi przy jednoczesnym włączeniu Zapomnianych snów i balansu HotA. Nie jest osobną edycją mechaniki."
 	},
 	"english" : {
 		"translations" : [
